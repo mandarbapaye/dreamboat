@@ -1,0 +1,17 @@
+# Reddit API
+praw==7.7.1
+
+# LLM Integration
+anthropic==0.39.0
+
+# CLI & Progress
+click==8.1.7
+rich==13.9.4
+
+# Data Processing
+python-dotenv==1.0.1
+pydantic==2.10.3
+
+# Utilities
+requests==2.32.3
+tenacity==9.0.0
